@@ -40,7 +40,7 @@ MineTo is a data analytics and machine learning platform for forecasting India's
 **ML/Forecasting:** ARIMA, LSTM (TensorFlow/Keras)  
 **Visualization:** Matplotlib, Seaborn, Plotly  
 **Interface:** Gradio  
-**Data Source:** DGCI&S, GSI, IBM
+**Data Source:** DGCI&S, Ministry of Commerce & Industry (Trade Statistics)
 
 ---
 
@@ -82,4 +82,4 @@ MineTo/
 
 ---
 
-**References:** DGCI&S, GSI, IBM | **License:** Hackathon Submission | **Updated:** December 2025
+**References:** DGCI&S,Ministry of Commerce & Industry (Trade Statistics) | **License:** Hackathon Submission | **Updated:** December 2025
