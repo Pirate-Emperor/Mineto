@@ -6,7 +6,7 @@
 
 ## Overview
 
-MineTo is a data analytics and machine learning platform for forecasting India's critical mineral (Copper, Lithium, Graphite) trade patterns. Leveraging EXIM data from DGCI&S, it provides strategic insights on import dependency, trade trends, and supply-demand forecasts through advanced statistical analysis and predictive modeling.
+MineTo is a data analytics and machine learning platform for forecasting India's critical mineral (Copper, Lithium, Graphite) trade patterns. Leveraging EXIM data from DGCI&S, it provides strategic insights on import dependency, trade trends, and supply-demand forecasts through advanced statistical analysis and predictive modelling.
 
 ---
 
@@ -35,12 +35,12 @@ MineTo is a data analytics and machine learning platform for forecasting India's
 
 ## Tech Stack
 
-**Data Processing:** Python, Pandas, NumPy  
-**Analysis:** Scikit-learn, ANOVA, Statistical modeling  
+**Data Processing:** Python, Selenium, Pandas, NumPy  
+**Analysis:** Scikit-learn, ANOVA, Statistical modelling  
 **ML/Forecasting:** ARIMA, LSTM (TensorFlow/Keras)  
 **Visualization:** Matplotlib, Seaborn, Plotly  
 **Interface:** Gradio  
-**Data Source:** DGCI&S, GSI, IBM
+**Data Source:** DGCI&S, Ministry of Commerce & Industry (Trade Statistics)
 
 ---
 
@@ -82,4 +82,4 @@ MineTo/
 
 ---
 
-**References:** DGCI&S, GSI, IBM | **License:** Hackathon Submission | **Updated:** December 2025
+**References:** DGCI&S, Ministry of Commerce & Industry (Trade Statistics) | **License:** Hackathon Submission | **Updated:** December 2025
