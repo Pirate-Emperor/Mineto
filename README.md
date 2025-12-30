@@ -1,6 +1,6 @@
 # MineTo: Mineral Forecasting Platform
 
-**Competition:** PLUTUS - Mineral Forecasting Hackathon | **Team:** PirateFleet | **Members:** 2
+**Competition:** PLUTUS - Mineral Forecasting Hackathon | **Team:** PirateFleet | **Members:** 2 (Rahul & Arbindra)
 
 ---
 
@@ -35,7 +35,7 @@ MineTo is a data analytics and machine learning platform for forecasting India's
 
 ## Tech Stack
 
-**Data Processing:** Python, Pandas, NumPy  
+**Data Processing:** Python (3.10.11), Pandas, NumPy  
 **Analysis:** Scikit-learn, ANOVA, Statistical modeling  
 **ML/Forecasting:** ARIMA, LSTM (TensorFlow/Keras)  
 **Visualization:** Matplotlib, Seaborn, Plotly  
@@ -53,7 +53,7 @@ pip install -r requirements.txt
 # Run pipeline
 python Phase_I_Data_Extraction/extract.py      # Extract data
 python Phase_II_EDA/analysis.py                # EDA & ANOVA
-python Phase_III_ML_Training/train_models.py   # Train forecasts
+python Phase_III_ML_Training/train_models.py   # Train forecasts (train_models_v2.py gives more advanced approach)
 python Phase_IV_UI/app.py                      # Launch dashboard
 ```
 
@@ -81,5 +81,3 @@ MineTo/
 ```
 
 ---
-
-**References:** DGCI&S, GSI, IBM | **License:** Hackathon Submission | **Updated:** December 2025
